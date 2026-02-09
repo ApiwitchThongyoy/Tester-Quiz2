@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.12.9 on win32)" generated="2026-02-09T15:58:22.262427" rpa="false" schemaversion="5">
+<suite id="s1" name="Quiz2" source="C:\Users\ACER\Desktop\Quiz2\Quiz2.robot">
+<kw name="Open Browser" owner="SeleniumLibrary" type="SETUP">
+<msg time="2026-02-09T15:58:22.450919" level="INFO">Opening browser 'chrome' to base url 'https://chiangmuan.igovapp.com'.</msg>
+<arg>https://chiangmuan.igovapp.com</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-09T15:58:22.450919" elapsed="2.941233"/>
+</kw>
+<test id="s1-t1" name="TC001 - Login with QR Code" line="19">
+<kw name="Click Login Button On Homepage">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[contains(text(),'เข้าสู่ระบบ')]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-09T15:58:25.393153" elapsed="0.025000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-09T15:58:25.418153" level="INFO">Clicking element '//*[contains(text(),'เข้าสู่ระบบ')]'.</msg>
+<arg>//*[contains(text(),'เข้าสู่ระบบ')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-09T15:58:25.418153" elapsed="1.494456"/>
+</kw>
+<status status="PASS" start="2026-02-09T15:58:25.393153" elapsed="1.519456"/>
+</kw>
+<kw name="Click LINE QR Login">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[contains(text(),'QR')]</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-09T15:58:26.914600" elapsed="0.466134"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-09T15:58:27.381754" level="INFO">Clicking element '//*[contains(text(),'QR')]'.</msg>
+<arg>//*[contains(text(),'QR')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-09T15:58:27.381754" elapsed="0.067231"/>
+</kw>
+<status status="PASS" start="2026-02-09T15:58:26.913602" elapsed="0.535383"/>
+</kw>
+<kw name="Wait For QR Scan">
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-09T15:58:27.451990" level="FAIL">Keyword 'BuiltIn.Log' expected 1 to 6 arguments, got 0.</msg>
+<doc>Logs the given message with the given level.</doc>
+<status status="FAIL" start="2026-02-09T15:58:27.450990" elapsed="0.001000">Keyword 'BuiltIn.Log' expected 1 to 6 arguments, got 0.</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>40s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-02-09T15:58:27.451990" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-02-09T15:58:27.449983" elapsed="0.002007">Keyword 'BuiltIn.Log' expected 1 to 6 arguments, got 0.</status>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-02-09T15:58:27.452984" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-02-09T15:58:25.392152" elapsed="2.060832">Keyword 'BuiltIn.Log' expected 1 to 6 arguments, got 0.</status>
+</test>
+<status status="FAIL" start="2026-02-09T15:58:22.264428" elapsed="5.189570"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Quiz2" id="s1" pass="0" fail="1" skip="0">Quiz2</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
